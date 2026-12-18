@@ -8,8 +8,6 @@ import math
 import os
 from pathlib import Path
 
-script_dir = Path(__file__).parent
-
 # THIS COUNTS RECTANGLES
 def count_rectangles(input):
     '''
@@ -70,7 +68,7 @@ def count_squares(map):
 
 def part1_tests():
 
-    folder = Path('C:/Users/leann/OneDrive/Documents/GitHub/advent-of-code/2026/day3/tests')
+    folder = Path('tests')
 
     for filename in folder.iterdir():
         with open(filename,'r') as file:
@@ -80,7 +78,7 @@ def part1_tests():
         print(f'{Path(filename).name}: {num_squares} square(s)')
 
 def part1():
-    filename = script_dir / 'day3_input.txt'
+    filename = Path('day3_input.txt')
 
     with open(filename, 'r') as file:
         map = file.read().splitlines()
